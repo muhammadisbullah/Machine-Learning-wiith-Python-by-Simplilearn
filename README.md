@@ -19,7 +19,10 @@ This project is dedicated to exploring and implementing foundational to advanced
 ```text
 Machine-Learning-wiith-Python-by-Simplilearn/
 │
-├── SUPERVISED LEARNING ALGORITHMS/   # Notebooks & scripts for supervised algorithms
+├── SUPERVISED LEARNING ALGORITHMS/   # Notebooks, dataset & scripts for supervised learning algorithms
+├── UNSUPERVISED LEARNING ALGORITHMS/ # Notebooks, dataset & scripts for unsupervised learning algorithms
+├── ENSEMBLE LEARNING/ # Notebooks, dataset & scripts for ensemble learning algorithms
+├── RECOMMENDER SYSTEM/ # Notebooks, dataset & scripts for recommender system
 ├── .gitignore                         # Excluded files and environment artifacts
 ├── LICENSE                            # Official MIT License
 └── README.md                          # Project documentation
